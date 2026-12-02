@@ -1,0 +1,4 @@
+*.pdf binary
+*.bin binary
+*.pickle binary
+*.sqlite3 binary
